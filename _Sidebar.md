@@ -1,10 +1,10 @@
 ## Home
-* Process Overview
-* Limitations
-* Outlook
+* [Process Overview](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Process-Overview)
+* [Limitations](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Limitations)
+* [Outlook](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Outlook)
 
 ## AI
-* AI Service for prescription
+* [AI Service for Prescription](https://github.com/DigiBP/Team-Chillon-Castle/wiki/AI-Service-for-Prescription)
 
 ## Services
 * [Check Patient Data](https://github.com/DigiBP/Team-Chillon-Castle/wiki/INTEGROMAT-Check-Patient-Data)
