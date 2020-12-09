@@ -7,7 +7,7 @@
 * AI Service for prescription
 
 ## Services
-* Check Data
+* [Check Patient Data](https://github.com/DigiBP/Team-Chillon-Castle/wiki/INTEGROMAT-Check-Patient-Data)
 * Send Mail
 
 ## Process Mining
