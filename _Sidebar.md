@@ -11,5 +11,6 @@
 * [Send Mail to Patient](https://github.com/DigiBP/Team-Chillon-Castle/wiki/INTEGROMAT-Send-Mail-to-Patient-with-Pharmacy-Information)
 * [Get Pharmacy Confirmation](https://github.com/DigiBP/Team-Chillon-Castle/wiki/INTEGROMAT-Get-Pharmacy-Confirmation)
 * [Create Calendar Entry](https://github.com/DigiBP/Team-Chillon-Castle/wiki/INTEGROMAT-Create-Calendar-Entry-for-Medication-Intake)
+* [Send Reminder to Patient](https://github.com/DigiBP/Team-Chillon-Castle/wiki/INTEGROAMT-Send-Reminder-to-Patient)
 
 ## Process Mining
