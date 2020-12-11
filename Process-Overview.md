@@ -14,5 +14,8 @@ If the drug is in stock, you skip these steps and immediately end up at the inte
 After having received the drug, the therapy starts and you have to take the medication regularly as prescribed. Here, too, we have identified a problem: Often there is no medication schedule on the prescription and you forget to take it. 
 <br><br>
 At some point, the package is empty. Then it depends on whether it is a temporary therapy (e.g., antibiotics) or a permanent prescription or medication that must always be taken (e.g., birth control pills, thyroid hormones). If the former is the case, the process is over. Otherwise, the pharmacy search begins again.  
+<br> 
+This process only consists of manual tasks. Time to change something about it!
 <br><br>
 # The To-Be Process
+What luck! the Chillon Castle team has improved and digitized the process. At last, medication therapy is no longer a problem. 
