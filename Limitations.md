@@ -8,6 +8,7 @@
 * _Service to get new student enrolments. Google Forms scans for new responses of the form which is only triggered every 15 minutes._
 * _Service to get new interview scores. Google Forms scans for new responses of the form which is only triggered every 15 minutes._
 <br><br> 
+ooder so: 
 **general process:**
 * The payment process has been excluded as it is not in the focus.
 <br>
