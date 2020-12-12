@@ -14,7 +14,7 @@
 </ul>
 
 <br><br> 
-ooder so: <br>
+oder so: <br>
 **general process:**
 * The payment process has been excluded as it is not in the focus.
 <br>
