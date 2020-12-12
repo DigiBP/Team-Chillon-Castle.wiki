@@ -1,6 +1,6 @@
 ## Home
 * [Process Overview](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Process-Overview)
-* [Database Overview](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Database-Overview)
+* [Data Objects Overview](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Database-Overview)
 * [Limitations](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Limitations)
 * [Outlook](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Outlook)
 
