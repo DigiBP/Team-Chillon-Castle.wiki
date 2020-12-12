@@ -1,0 +1,7 @@
+# Disco
+
+# Tableau Dashboard
+
+* Anzahl Prozessinstanzen über die Zeit
+* Anzahl activityName --> wählen die Kunden eher online-oder physische apotheken aus? 
+* Dauer PatientConfirmation/PharmacyConfirmation
