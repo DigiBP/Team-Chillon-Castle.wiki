@@ -3,6 +3,7 @@
 * [Data Objects Overview](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Data-Objects-Overview)
 * [Limitations](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Limitations)
 * [Outlook](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Outlook)
+* [Deliverables](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Deliverables)
 
 ## AI
 * [AI Service for Prescription](https://github.com/DigiBP/Team-Chillon-Castle/wiki/AI-Service-for-Prescription)
