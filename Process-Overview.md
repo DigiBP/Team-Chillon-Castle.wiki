@@ -20,6 +20,18 @@ At some point, the package is empty. Then it depends on whether it is a temporar
 This process only consists of manual tasks. Time to change something about it!
 <br><br>
 # The To-Be Process
-What luck! the Chillon Castle team has improved and digitized the process. At last, medication therapy is no longer a problem. 
+What luck! the Chillon Castle team has improved and digitalized the process. At last, medication therapy is no longer a problem. 
 <br><br>
-While the As-Is Process is shown from the patient's perspective, the To-be Process is described from the Drug Tracker's perspective. 
+While the As-Is Process is shown from the patient's perspective, the To-be Process is described from the Drug Tracker's perspective.
+<br><br>
+The first step is, again about receiving the prescription from the medical physician. The prescription includes the following information:
+<ul>
+<li>Patient Name</li>
+<li>Zip</li>
+<li>e-Mail</li>
+<li>Information, if patient prefers an ePharmacy or not</li>
+<li>Name of the Drug</li>
+<li>Medication Plan</li>
+<li>Package Size</li>
+</ul>
+<br>
