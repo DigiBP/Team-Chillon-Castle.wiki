@@ -4,4 +4,17 @@ We wouldn't be Team Chillon Castle if we weren't constantly improving.
 Everyone starts small. However, our vision is huge!
 <br><br>
 Here is a preview of the upcoming developments of the Drugtracker: 
+<ul>
+<li>Integrate services into an app</li>
+<ul>
+<li>no Mails anymore, but notifications and Push-up messages for reminders</li>
+</ul>
+</li>
+<li>Reminder for each medication intake</li>
+<li>More detailed information about pharmacies </li>
+<ul>
+<li>including the distance, using location (like Google Maps)</li>
+</ul>
+</li>
+</ul>
 
