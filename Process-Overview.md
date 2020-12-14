@@ -24,7 +24,7 @@ What luck! the Chillon Castle team has improved and digitalized the process. At 
 <br><br>
 While the As-Is Process is shown from the patient's perspective, the To-be Process is described from the Drug Tracker's perspective.
 <br><br>
-The first step is, again about receiving the prescription from the medical physician. The prescription includes the following information:
+The first step is, again, about receiving the prescription from the medical physician. The prescription includes the following information:
 <ul>
 <li>Patient Name</li>
 <li>Zip</li>
@@ -34,4 +34,16 @@ The first step is, again about receiving the prescription from the medical physi
 <li>Medication Plan</li>
 <li>Package Size</li>
 </ul>
-<br>
+These information will be loaded into a patient database. 
+<br><br>
+Based on the input from the prescription regarding pharmacy preference, an Mail is sent to the patient with pharmacy information. Participating pharmacies are stored in a pharmacy database. Only those pharmacies are suggested to the patient which also have the respective drug in stock. Thus, it no longer happens that one chooses a pharmacy that has to order the drug first. 
+<br><br>
+Once the medication has been delivered or collected, the pharmacy confirms this using a GForm and the individual patient ID. 
+<br><br>
+The DrugTracker thus knows when the therapy can start and sends the customer a calendar entry for taking the medication. The necessary information (medication plan and package size, on which basis the length of therapy is calculated) again comes from the patient database.
+<br><br>
+3 days before the pack becomes empty, the patient receives a reminder by mail. He/she is also asked to inform the DrugTracker via a GForm whether the treatment should be continued or not.
+<br><br>
+If yes, the process starts again with sending the patient suitable pharmacies via Mail. In this case, the system automatically assumes that the prescription is a permanent one, so the information from the patient database remains. If something changes, the patient would have to refuse further treatment and upload a new prescription.
+<br><br>
+The process ends with the decision that the treatment should not be continued.
