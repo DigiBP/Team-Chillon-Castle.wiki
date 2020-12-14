@@ -7,7 +7,7 @@ Here is a preview of the upcoming developments of the Drugtracker:
 <ul>
 <li>Integrate services into an app</li>
 <ul>
-<li>no Mails anymore, but notifications and Push-up messages for reminders</li>
+<li>no mails anymore, but notifications and Push-up messages for reminders</li>
 </ul>
 </li>
 <li>Reminder for each medication intake</li>
