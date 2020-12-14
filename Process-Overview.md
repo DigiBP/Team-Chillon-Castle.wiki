@@ -36,7 +36,7 @@ The first step is, again, about receiving the prescription from the medical phys
 </ul>
 These information will be loaded into a patient database. 
 <br><br>
-Based on the input from the prescription regarding pharmacy preference, a Mail is sent to the patient with pharmacy information. Participating pharmacies are stored in a pharmacy database. Only those pharmacies are suggested to the patient which also have the respective drug in stock. Thus, it no longer happens that one chooses a pharmacy that has to order the drug first. (See [here](https://github.com/DigiBP/Team-Chillon-Castle/wiki/INTEGROMAT-Send-Mail-to-Patient-with-Pharmacy-Information) for more information)
+Based on the input from the prescription regarding pharmacy preference, a Mail is sent to the patient with pharmacy information. Participating pharmacies are stored in a pharmacy database. Only those pharmacies are suggested to the patient which also have the respective drug in stock. Thus, it no longer happens that one chooses a pharmacy that has to order the drug first. (See [[here|INTEGROMAT-Send-Mail-to-Patient-with-Pharmacy-Information]] for more information)
 <br><br>
 Once the medication has been delivered or collected, the pharmacy confirms this using a GForm and the individual patient ID. 
 <br><br>
