@@ -18,3 +18,10 @@
 
 ## Process Mining
 * [Overview](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Overview)
+
+## Deliverables 
+* Modelling artifacts
+* Project artifacts
+* Cloud-based deployment
+* Link to Video on SwitchTube
+
