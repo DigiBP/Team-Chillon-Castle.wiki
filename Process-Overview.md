@@ -36,7 +36,7 @@ The first step is, again, about receiving the prescription from the medical phys
 </ul>
 These information will be loaded into a patient database. 
 <br><br>
-What you can't see in the process is that an individual patient ID is now generated in the background. It is needed in the further process. (See [[here|Get-Data-&-Generate-Business-Key]] for more information)
+What you can't see in the process is that an individual patient ID is now generated in the background. It is needed in the further process. (See [[here|Get-Data-and-Generate-Business-Key]] for more information)
 <br><br>
 Based on the input from the prescription regarding pharmacy preference, a Mail is sent to the patient with pharmacy information. Participating pharmacies are stored in a pharmacy database. Only those pharmacies are suggested to the patient which also have the respective drug in stock. Thus, it no longer happens that one chooses a pharmacy that has to order the drug first. (See [[here|INTEGROMAT-Send-Mail-to-Patient-with-Pharmacy-Information]] for more information)
 <br><br>
