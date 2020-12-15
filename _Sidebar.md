@@ -6,7 +6,7 @@
 * [Deliverables](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Deliverables)
 
 ## AI
-* [AI Service for Prescription](https://github.com/DigiBP/Team-Chillon-Castle/wiki/AI-Service-for-Prescription)
+* [AI Service for Prescription](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Artificial-Intelligence)
 
 ## Services
 * [Get Data & Generate Business Key](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Get-Data-&-Generate-Business-Key)
