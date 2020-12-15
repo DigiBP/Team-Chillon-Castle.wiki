@@ -1,2 +1,2 @@
-_Lea Urselmann | Annika Rapp | Phalgun Chowdhary Chintala| Vera Fanaj_
+_Lea Urselmann | Annika Rapp | Phalgun Chowdhary Chintala | Vera Fanaj_
 
