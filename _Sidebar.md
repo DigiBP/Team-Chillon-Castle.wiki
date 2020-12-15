@@ -9,7 +9,7 @@
 * [AI Service for Prescription](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Artificial-Intelligence)
 
 ## Services
-* [Get Data & Generate Business Key](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Get-Data-&-Generate-Business-Key)
+* [Get Data & Generate Business Key](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Get-Data-and-Generate-Business-Key)
 * [Send Mail to Patient](https://github.com/DigiBP/Team-Chillon-Castle/wiki/INTEGROMAT-Send-Mail-to-Patient-with-Pharmacy-Information)
 * [Get Pharmacy Confirmation](https://github.com/DigiBP/Team-Chillon-Castle/wiki/INTEGROMAT-Get-Pharmacy-Confirmation)
 * [Create Calendar Entry](https://github.com/DigiBP/Team-Chillon-Castle/wiki/INTEGROMAT-Create-Calendar-Entry-for-Medication-Intake)
