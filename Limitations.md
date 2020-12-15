@@ -1,4 +1,3 @@
-# Limitations
 The following limitations could be identified:
 <br>
 <br>
