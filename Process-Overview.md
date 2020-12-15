@@ -24,6 +24,9 @@ What luck! the Chillon Castle team has improved and digitalized the process. At 
 <br><br>
 While the As-Is Process is shown from the patient's perspective, the To-be Process is described from the Drug Tracker's perspective.
 <br><br>
+
+![To-Be Process](https://user-images.githubusercontent.com/73244755/102214649-e45b9f80-3ed8-11eb-9e02-fa9e34a31f08.png)
+
 The first step is, again, about receiving the prescription from the medical physician. (See [[here|Artificial-Intelligence]] for more information about the AI part) The prescription includes the following information:
 <ul>
 <li>Patient Name</li>
