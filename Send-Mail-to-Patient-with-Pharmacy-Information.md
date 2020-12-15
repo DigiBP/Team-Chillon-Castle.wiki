@@ -1,4 +1,4 @@
-# Send Mail to Patient with Pharmacy Information
+
 
 1. Send Mail to Patient with ePharmacy Information
 
