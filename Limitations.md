@@ -20,7 +20,6 @@ The following limitations could be identified:
 <li>There are several integromat scenarios that only run every 15 minutes, anything less requires a paid subscription:</li>
 <ul>
 <li>Service to update the missing document(s). GMail scans for new mails which is only triggered every 15 minutes.</li>
-<li>Service to get new student enrolments. Google Forms scans for new responses of the form which is only triggered every 15 minutes.</li>
-<li>Service to get new interview scores. Google Forms scans for new responses of the form which is only triggered every 15 minutes.</li>
+<li>Service to get patient/pharmacy confirmation. Google Forms scans for new responses of the form which is only triggered every 15 minutes.</li>
 </ul>
 </ul>
