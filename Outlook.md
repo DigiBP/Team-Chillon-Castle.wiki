@@ -18,3 +18,4 @@ Here is a preview of the upcoming developments of the DrugTracker:
 </li>
 </ul>
 
+![Prototype](https://user-images.githubusercontent.com/73274469/102223420-fa6f5d00-3ee4-11eb-9039-7ed7e7c6dcc7.png)
