@@ -15,9 +15,11 @@ The pharmacy database sheet holds the information of the available pharmacies fo
 
 ## 3. Pharmacy Confirmation - Google Form & Google Sheet
 <img width="1224" alt="pharmacy_gfrom" src="https://user-images.githubusercontent.com/67758661/102203992-91c6b700-3ec9-11eb-8f81-f6d9c2f90307.png">
+
 [This](https://docs.google.com/forms/d/e/1FAIpQLSdF8RJAyRuUuCu3af-3a4_LmaKEE6ebuqUplmPJCxX79SdAOw/viewform?usp=sf_link) Google Form is filled out by the pharmacy once the patient received the prescribed medication. To uniquely identify which instance the response belongs to, the respective business key (patient ID) is provided. The responses from this form are automatically stored in the corresponding [Google Sheet](https://docs.google.com/spreadsheets/d/1651hoOIp8arStsHtvgRs7_J9tgReutBWBOf4p_PlEgo/edit?usp=sharing).
 
 ## 4. Patient Confirmation - Google Form & Google Sheet 
 <img width="1224" alt="patient_gform" src="https://user-images.githubusercontent.com/67758661/102204017-9d19e280-3ec9-11eb-8c4e-ed90a94e8177.png">
+
 The patient receives the link to [this](https://docs.google.com/forms/d/e/1FAIpQLSdlIxQjXDUEb427Nzel6AJRELq8gFuHE-RcE4QUQ5Y0j_mepQ/viewform?usp=sf_link) google form in an automated Email to confirm if the treatment is finished, or if a new package is needed to continue the treatment. Again, the respective business key (patient ID) needs to be provided to match the response to the correct instance. 
 The responses from this form are automatically stored in the corresponding [Google Sheet](https://docs.google.com/spreadsheets/d/18Rt6cKHqkUz1L6KCTQq1pLPB9d374Up9nNC1hFqbtS0/edit?usp=sharing).
