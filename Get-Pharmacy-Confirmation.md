@@ -1,6 +1,9 @@
 
 <img width="705" alt="Pharmacy_Confirmation" src="https://user-images.githubusercontent.com/67758661/101630294-ffcf3200-3a22-11eb-89cc-aec93159441b.png">
 
+Whenever a new form was submitted via Google Forms, then the Integromat scenario is triggered and sends a HTTP request to the Camunda instance (hosted on Herokuapp). For that a message is used in Camunda (Message Name: Message_0rs41im)
+
+Link to the Google Forms:
 
 ### HTTP Request (made to Camunda): 
 
