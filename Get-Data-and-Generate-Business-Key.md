@@ -24,8 +24,8 @@ Last but not least, in order to continue our process, the necessary variables ar
 
 ```
 {"messageName" : "ePrescription2", 
-   "businessKey": "{{businessKey}}",
-   "processVariables" : 
+ "businessKey": "{{businessKey}}",
+  "processVariables" : 
    {
    "PatientName" : {"value" : "{{patientName}}", "type": "String"},
    "PatientZIP" : {"value" : "{{patientZip}}", "type": "Integer"}, 
