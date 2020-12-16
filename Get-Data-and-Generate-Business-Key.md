@@ -14,7 +14,7 @@
 ### Payload: 
 
 ```
-{"messageName" : "ePrescription1", 
+{"messageName" : "ePrescription2", 
 "businessKey": "{{businessKey}}",
 "processVariables" : 
 {"PatientName" : {"value" : "{{patientName}}", "type": "String"},
@@ -29,8 +29,8 @@
 ```
 
 ### Payload parameters
-| Parameter |     Explanation| 
-| :---       |     :---      |
-| messageName  | The name of the message used in Camunda. | 
-| businessKey   |businessKey of the running instance in Camunda. | 
-| processVariables   | All variables used for the Chillon Drugtracker process. | 
+| Parameter |     Explanation| Value to use|
+| :---       |     :---      | :---|
+| messageName  | The name of the message used in Camunda. |ePrescription2 |
+| businessKey   |businessKey of the running instance in Camunda. |businessKey |
+| processVariables   | A list of objects containing the name, value and type of the variable. <p>These values will then be mapped inside the process. | see above|
