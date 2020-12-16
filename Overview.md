@@ -18,6 +18,17 @@ As we finished our final process late, we have only two instances to look at. Th
 
 # Tableau Dashboard
 
+From the file the following variables are used to set up a Tableau dashboard: 
+* activityName
+* activityType
+* processInstanceId
+* startTime
+* endTime
+* durationInMillis
+* completeScope
+
+
+
 * Anzahl Prozessinstanzen über die Zeit
 * Anzahl activityName --> wählen die Kunden eher online-oder physische apotheken aus? 
 * Dauer PatientConfirmation/PharmacyConfirmation
