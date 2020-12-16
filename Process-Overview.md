@@ -41,13 +41,13 @@ These information will be loaded into a patient database.
 <br><br>
 What you can't see in the process is that an individual patient ID is now generated in the background. It is needed in the further process. (See [[here|Get-Data-and-Generate-Business-Key]] for more information)
 <br><br>
-Based on the input from the prescription regarding pharmacy preference, a Mail is sent to the patient with pharmacy information. Participating pharmacies are stored in a pharmacy database. Only those pharmacies are suggested to the patient which also have the respective drug in stock. Thus, it no longer happens that one chooses a pharmacy that has to order the drug first. (See [[here|Send-Mail-to-Patient-with-Pharmacy-Information]] for more information)
+Based on the input from the prescription regarding pharmacy preference, a Mail is sent to the patient with pharmacy information. Participating pharmacies are stored in a pharmacy database. Only those pharmacies are suggested to the patient which also have the respective drug in stock. Thus, it no longer happens that one chooses a pharmacy that has to order the drug first. (See [[here|Send-Mail-to-Patient-with-Pharmacy-Information]] for more information) The xor gateway displays the different options (ePharmacy or not). Subsequently, the gateway is merged again. Alternatively, this gateway could also have been represented in Integromat with a router. Nevertheless, in order to clarify what happens within the business process model, it was also represented in the camunda process.
 <br><br>
-Once the medication has been delivered or collected, the pharmacy confirms this using a GForm and the individual patient ID. (See [[here|Get-Pharmacy-Confirmation]] for more information)
+Once the medication has been delivered or collected, the pharmacy confirms this using a Google Form and the individual patient ID. (See [[here|Get-Pharmacy-Confirmation]] for more information)
 <br><br>
 The DrugTracker thus knows when the therapy can start and sends the customer a calendar entry for taking the medication. The necessary information (medication plan and package size, on which basis the length of therapy is calculated) again comes from the patient database. (See [[here|Create-Calendar-Entry-for-Medication-Intake]] for more information)
 <br><br>
-3 days before the pack becomes empty, the patient receives a reminder by mail. He/she is also asked to inform the DrugTracker via a GForm whether the treatment should be continued or not. (See [[here|Send-Reminder-to-Patient]] for more information)
+3 days before the pack becomes empty, the patient receives a reminder by mail. He/she is also asked to inform the DrugTracker via a Google Form whether the treatment should be continued or not. (See [[here|Send-Reminder-to-Patient]] for more information)
 <br><br>
 If yes, the process starts again with sending the patient suitable pharmacies via Mail. In this case, the system automatically assumes that the prescription is a permanent one, so the information from the patient database remains. If something changes, the patient would have to refuse further treatment and upload a new prescription.
 <br><br>
