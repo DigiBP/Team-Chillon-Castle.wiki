@@ -23,8 +23,8 @@ Link to the Google Forms:
 
 ```
 {"messageName": "Message_10kclha",
-   "businessKey":{{BusinessKey}},
-   "processVariables": 
+ "businessKey":{{BusinessKey}},
+  "processVariables": 
    {
    "NewPackage": { "value": "{{NewPackage}}", "type": "string" }
    }
