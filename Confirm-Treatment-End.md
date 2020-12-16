@@ -17,7 +17,8 @@ This service will only send an E-Mail to the patient if in the previous step (Ge
 | :---       |     :---      |
 | URL  | https://hook.integromat.com/ipilubp2pab3ua6tltqd4rsfmx4t3oek | 
 | Method   |POST| 
-| Headers   | Content-Type: application/json| 
+| Headers   | Map; ```Content-Type: application/json, Accept: application/json```| 
+| Payload | ```out = JSON.stringify({"businessKey":businessKey});```|
 
 ### E-Mail template: 
 
