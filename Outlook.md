@@ -4,7 +4,6 @@ Everyone starts small. However, our vision is huge!
 Here is a preview of the upcoming developments of the DrugTracker: 
 <ul>
 <li> Create connection between real pharmacy databases and the Chillon Drug Tracker for live information on which drugs are in stock and to easily confirm the patient received the prescribed drug
-<li>Integrate GPS service to directly identify pharmacies close to the patient and give directions
 <li>Integrate services into an app</li>
 <ul>
 <li>no mails anymore, but notifications and Push-up messages for reminders</li>
