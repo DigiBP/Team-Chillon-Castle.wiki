@@ -1,5 +1,5 @@
 ## 1. Patient Database - Google Sheet 
-[This](https://docs.google.com/spreadsheets/d/1tbLYRSAfDMbr8cueQInhWVA6ISAD2c8kc9X7EonvOX8/edit?usp=sharing) is our patient database: 
+This is our [patient database](https://docs.google.com/spreadsheets/d/1tbLYRSAfDMbr8cueQInhWVA6ISAD2c8kc9X7EonvOX8/edit?usp=sharing):
 <img width="1241" alt="patient_database" src="https://user-images.githubusercontent.com/67758661/102203652-241a8b00-3ec9-11eb-878b-95c821f3c07b.png">
 The data from this databased is used during the several process steps, most importantly the medication plan and the patient's Email address. 
 
@@ -9,7 +9,7 @@ The data from this databased is used during the several process steps, most impo
 * Column L: The number of days to take the drug is calculated by the following formula: ```=H2/(I2+J2+K2)```
 
 ## 2. Pharmacy Database - Google Sheet
-[This](https://docs.google.com/spreadsheets/d/1s-ZOAWZX4bhi8wovDaQ8PW7fmxpAbLd_TCMLmsCbTTU/edit?usp=sharing) is our pharmacy database:
+This is our [pharmacy database](https://docs.google.com/spreadsheets/d/1s-ZOAWZX4bhi8wovDaQ8PW7fmxpAbLd_TCMLmsCbTTU/edit?usp=sharing):
 <img width="1268" alt="pharmacy_database" src="https://user-images.githubusercontent.com/67758661/102203683-2ed52000-3ec9-11eb-8ac8-9cf9f06ec21e.png">
 The pharmacy database sheet holds the information of the available pharmacies for this process, including the address and opening times for physical pharmacies and the weblinks to the online pharmacies. We expect the online pharmacies to have any drug in stock or rather it would not really make a difference for the patient if the drug is in stock there or not, since the patient needs to wait for the delivery anyway. Which is why this information is only included for the physical pharmacies. For this prototype only a few pharmacies were added and a selection of drugs were randomly assigned. 
 
