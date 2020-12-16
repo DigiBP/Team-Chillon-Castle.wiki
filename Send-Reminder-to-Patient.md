@@ -17,7 +17,8 @@ This service sends a reminder a few days before the patient runs out of the drug
 | :---       |     :---      |
 | URL  | https://hook.integromat.com/usb4wppdls6stg39p7nhxigayv6gwjfr | 
 | Method   |POST| 
-| Headers   | Content-Type: application/json| 
+| Headers   | Map; ```Content-Type: application/json, Accept: application/json```| 
+|Payload| ```out = JSON.stringify({"businessKey":businessKey});```|
 
 ### E-Mail template: 
 
