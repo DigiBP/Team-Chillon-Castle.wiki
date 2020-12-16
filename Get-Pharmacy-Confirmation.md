@@ -1,9 +1,10 @@
 
 <img width="705" alt="Pharmacy_Confirmation" src="https://user-images.githubusercontent.com/67758661/101630294-ffcf3200-3a22-11eb-89cc-aec93159441b.png">
 
-Whenever a new form was submitted via Google Forms, then the Integromat scenario is triggered and sends a HTTP request to the Camunda instance (hosted on Herokuapp). For that a message is used in Camunda (Message Name: Message_0rs41im)
+The pharmacy has to confirm, that the patient received the drug. This is done by simply submitting the patient ID via [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSdF8RJAyRuUuCu3af-3a4_LmaKEE6ebuqUplmPJCxX79SdAOw/viewform), then the Integromat scenario is triggered and sends an HTTP request to the Camunda instance (hosted on Herokuapp). For that, a message is used in Camunda (Message Name: Message_0rs41im). 
 
-Link to the Google Forms:
+This confirmation then triggers the creation of the [patient's treatment plan.](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Create-Calendar-Entry-for-Medication-Intake)
+
 
 ### HTTP Request (made to Camunda): 
 
@@ -20,7 +21,8 @@ Link to the Google Forms:
 ```
 {"messageName": "Message_0rs41im",
  "businessKey": {{Business Key}},
-  "processVariables": {
+  "processVariables": 
+   {
     "timestamp": { "value": "{{Zeitstempel}}", "type": "string" }
    }
 }
