@@ -11,6 +11,7 @@ The following limitations could be identified:
 ## AI Part
 <ul>
 <li>The AI system which reads the prescription is designed for the time being to run only for a modified prescription.</li>
+<li>The handwriting recognition does not work perfectly without any spelling mistakes. However for the process to run smoothly, no spelling errors can be admitted. Therefore a photo of a type written prescription is used for now. 
 </ul>
 <br>
 
