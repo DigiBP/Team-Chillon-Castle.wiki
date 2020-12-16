@@ -27,11 +27,8 @@ From the file the following variables are used to set up a Tableau dashboard:
 * durationInMillis
 * completeScope
 
+<img width="1073" alt="Bildschirmfoto 2020-12-16 um 22 00 02" src="https://user-images.githubusercontent.com/67758661/102405928-1b6da600-3fea-11eb-8a25-ed8c6a7d9405.png">
 
-
-* Anzahl Prozessinstanzen über die Zeit
-* Anzahl activityName --> wählen die Kunden eher online-oder physische apotheken aus? 
-* Dauer PatientConfirmation/PharmacyConfirmation
 
 
 https://drugtracker.herokuapp.com/rest/history/activity-instance
