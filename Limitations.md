@@ -21,4 +21,4 @@ The following limitations could be identified:
 * All our Integromat scenarios only run every 15 minutes, anything less requires a paid subscription.
 
 ## Process Mining
-* The basis for the process mining are two process instances. We are not able to draw valid conclusions for improvements based on this. 
+* The basis for the process mining are two process instances. We are not yet able to draw valid conclusions for improvements based on this. The representation is to be seen as a preparation for later monitoring. 
