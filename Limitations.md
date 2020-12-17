@@ -19,3 +19,6 @@ The following limitations could be identified:
 
 ## Service Tasks
 * All our Integromat scenarios only run every 15 minutes, anything less requires a paid subscription.
+
+## Process Mining
+* As we finished our final process late, we have only two instances to look at, which is definitely not meaningful.
