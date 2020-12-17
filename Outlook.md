@@ -3,7 +3,7 @@ Everyone starts small. However, our vision is huge!
 <br><br>
 Here is a preview of the upcoming developments of the DrugTracker: 
 <ul>
-<li> Create connection between real pharmacy databases and the Chillon Drug Tracker for live information on which drugs are in stock and to easily confirm the patient received the prescribed drug
+<li> Create connection between real pharmacy databases and the Chillon DrugTracker for live information on which drugs are in stock and to easily confirm the patient received the prescribed drug
 <li>Integrate services into an app</li>
 <ul>
 <li>no mails anymore, but notifications and Push-up messages for reminders</li>
@@ -14,8 +14,6 @@ Here is a preview of the upcoming developments of the DrugTracker:
 <ul>
 <li>including the distance, using location (like Google Maps)</li>
 </ul>
-</li>
-<li>Connection to the pharmacy system. That will improve e.g. the confirmation prozess of the pharmacy (that the patient received the drug).</li>
 </li>
 
 ![Prototype](https://user-images.githubusercontent.com/73274469/102223420-fa6f5d00-3ee4-11eb-9039-7ed7e7c6dcc7.png)
