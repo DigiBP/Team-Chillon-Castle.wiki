@@ -3,7 +3,7 @@
 
  
 
-The Chillon Drug Tracker sends the patient a reminder 3 days before running out of the drug.  
+The Chillon DrugTracker sends the patient a reminder 3 days before running out of the drug.  
 
 Clicking on the provided link, which is included in the reminder mail, leads to a [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdlIxQjXDUEb427Nzel6AJRELq8gFuHE-RcE4QUQ5Y0j_mepQ/viewform). There the patient can indicate if the treatment continues or not. If the patient clicks yes, the process starts over from the beginning. If the patient clicks no, the process is finished and a last E-Mail is sent. So, whenever a new form is submitted via [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdlIxQjXDUEb427Nzel6AJRELq8gFuHE-RcE4QUQ5Y0j_mepQ/viewform), the Integromat scenario is triggered and sends an HTTP request to the Camunda instance (hosted on Herokuapp). For that, a message is used in Camunda (Message Name: Message_10kclha).
 
