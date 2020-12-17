@@ -10,7 +10,7 @@
 
 ## Services
 * [Get Data & Generate Business Key](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Get-Data-and-Generate-Business-Key)
-* [Send Mail to Patient](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Send-Mail-to-Patient-with-Pharmacy-Information)
+* [Send E-Mail to Patient](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Send-E-Mail-to-Patient-with-Pharmacy-Information)
 * [Get Pharmacy Confirmation](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Get-Pharmacy-Confirmation)
 * [Create Calendar Entry](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Create-Calendar-Entry-for-Medication-Intake)
 * [Send Reminder to Patient](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Send-Reminder-to-Patient)
