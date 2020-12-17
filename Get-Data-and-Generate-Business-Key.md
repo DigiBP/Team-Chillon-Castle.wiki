@@ -4,7 +4,7 @@ As described in the [AI part](wiki/Artificial-Intelligence), the prescription is
  
 The scenario starts with the module "Watch Rows", which checks if a new row has been added to the [patient database](https://docs.google.com/spreadsheets/d/1tbLYRSAfDMbr8cueQInhWVA6ISAD2c8kc9X7EonvOX8/edit?usp=sharing). If this is the case, the scenario and thus the process in Camunda is triggered automatically. 
 
-In a next a random business key (or patient ID) is created and set per instance (```{{round(random * 1000)}}```), which will be used throughout the process. To ensure that this key is inserted in the correct row, we have defined a variable "rowNumber" that is increased by 1 after each cycle. 
+In a next step a random business key (or patient ID) is created and set per instance (```{{round(random * 1000)}}```), which will be used throughout the process. To ensure that this key is inserted in the correct row, we have defined a variable "rowNumber" that is increased by 1 after each cycle. 
 
 The newly created business key is then sent directly to our [patient database](https://docs.google.com/spreadsheets/d/1tbLYRSAfDMbr8cueQInhWVA6ISAD2c8kc9X7EonvOX8/edit?usp=sharing). 
 
