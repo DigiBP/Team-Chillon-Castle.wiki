@@ -13,15 +13,9 @@ The following limitations could be identified:
 ## AI Part
 <ul>
 <li>The AI system which reads the prescription is designed for the time being to run only for a modified prescription.</li>
-<li>The handwriting recognition does not work perfectly without any spelling mistakes. However for the process to run smoothly, no spelling errors can be admitted. Therefore, a photo of a type written prescription is used for now. 
+<li>The handwriting recognition does not work perfectly without any spelling mistakes. However for the process to run smoothly, no spelling errors can be admitted. Therefore, a photo of a typewritten prescription is used for now. 
 </ul>
 <br>
 
 ## Service Tasks
-<ul>
-<li>There are several Integromat scenarios that only run every 15 minutes, anything less requires a paid subscription:</li>
-<ul>
-<li>Service to update the missing document(s). Google Mail scans for new mails which is only triggered every 15 minutes.</li>
-<li>Service to get patient/pharmacy confirmation. Google Forms scans for new responses of the form which is only triggered every 15 minutes.</li>
-</ul>
-</ul>
+* All our Integromat scenarios only run every 15 minutes, anything less requires a paid subscription.
