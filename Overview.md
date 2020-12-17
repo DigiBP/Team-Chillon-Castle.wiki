@@ -1,6 +1,6 @@
 # Disco
 
-Through process mining with Disco, it is easy to spot where our process might have further improvement potential. However, the results should be taken with caution, as the underlying data does not represent real-world data and are limited to two process instances. 
+To be able to discover where our process might have further improvement potential, we decided for preparing process mining with Disco. The representations below should be considered as preparation for later monitoring. Today's results should be taken with caution, as the underlying data does not represent real-world data and are limited to two process instances. 
 
 We gathered the data via the following link: https://drugtracker.herokuapp.com/rest/history/activity-instance. Next, the data was transformed into an [Excel-File](https://github.com/DigiBP/Team-Chillon-Castle/blob/master/Project%20Artifacts/Chillon_DrugTracker_Eventlog_16.12.xlsx), modified, and finally uploaded to Disco/Tableau. 
 
