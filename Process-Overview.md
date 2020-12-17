@@ -4,8 +4,7 @@ In the following, the As-Is Process and the To-Be Process of our Project work wi
 # The As-Is Process
 ![As-Is Process](https://user-images.githubusercontent.com/73244755/101992452-b21d2880-3cb3-11eb-8adb-d5fdfe017508.png)
 
-The topic is drug therapy. The process we automated starts with the prescription of a drug and ends with the end of the drug therapy. 
-<br>The focus will be on a reminder function, as the Chillon Castle team has already had its own experience with forgetting to take medication and to buy a new package. But first, let's describe the steps in detail. <br> <br>
+The topic is drug therapy. The process we automated starts with the prescription of a drug and ends with the end of the drug therapy. The focus will be on a reminder function, as the Chillon Castle team has already had its own experience with forgetting to take medication and to buy a new package. But first, let's describe the steps in detail. <br> <br>
 After getting a prescription from the doctor, the first thing you usually do is to look for a pharmacy. The difficulty with this is that you don't know whether the pharmacy you've chosen has the drug in stock or not.<br>
 So that's something you only find out at your local pharmacy. 
 <br><br>
