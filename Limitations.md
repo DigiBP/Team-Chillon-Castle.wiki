@@ -19,6 +19,7 @@ The following limitations could be identified:
 
 ## Service Tasks
 * All our Integromat scenarios only run every 15 minutes, anything less requires a paid subscription.
+<br>
 
 ## Process Mining
 * The basis for the process mining are two process instances. We are not yet able to draw valid conclusions for improvements based on this. The representation is to be seen as a preparation for later monitoring. 
