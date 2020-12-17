@@ -28,7 +28,7 @@ Dear {PatientName},
 you have finished your treatment with {PatientDrug}.
 <br>
 
-Thank you for using the Chillon Drugtracker.
+Thank you for using the Chillon DrugTracker.
 <br>
 
 We are glad that you feel better,
