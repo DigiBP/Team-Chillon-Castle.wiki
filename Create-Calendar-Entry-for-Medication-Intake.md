@@ -6,7 +6,7 @@ The patient receives a treatment plan with the information from the prescription
 
 The calendar invite is set for the duration of her treatment (```End Date: {{addDays(Zeitstempel; sum(1; NumberOfDays))}}```). From the [patient database](https://docs.google.com/spreadsheets/d/1tbLYRSAfDMbr8cueQInhWVA6ISAD2c8kc9X7EonvOX8/edit?usp=sharing), we are able to get the variables needed for the Google Calendar Event. 
 
-<p>To create an Google Calendar Event, GMAIL is used with the following credentials: 
+<p>To create an Google Calendar Event, Google Mail is used with the following credentials: 
 <ul>
 <li> E-Mail: chillon.drugtracker@gmail.com</li>
 <li> Password: ChillonDrugtracker2020 </li>
@@ -39,4 +39,4 @@ Should you have any further questions you can reach out to chillon.drugtracker@g
 
 Get well soon, 
 
-Your Chillon Drugtracker Team
+Your Chillon DrugTracker Team
