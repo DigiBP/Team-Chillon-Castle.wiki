@@ -15,8 +15,12 @@ Here is a preview of the upcoming developments of the DrugTracker:
 <li>including the distance, using location (like Google Maps)</li>
 </ul>
 </li>
-</ul>
+<li>Connection to the pharmacy system. That will improve e.g. the confirmation prozess of the pharmacy (that the patient received the drug).</li>
+</li>
 
 ![Prototype](https://user-images.githubusercontent.com/73274469/102223420-fa6f5d00-3ee4-11eb-9039-7ed7e7c6dcc7.png)
 
+<br>
+</ul>There are much more opportunities to further develop the Chillon DrugTracker. 
+One might include more pesonal health data or tracking services into the App. So that e.g. the patient can document the progress of the drug therapy. A connection to the physician's system would facilitate direct contact with the physician (e.g. for a new prescription or a possible new dosage). The doctor could then also load the prescription directly into the app. 
 
