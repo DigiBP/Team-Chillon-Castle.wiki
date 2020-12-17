@@ -36,7 +36,7 @@ Subject: Choose your ePharmacy
 
 Dear {{patientName}},
 
-thank you very much for submitting your prescription through Chillon Drugtracker! 
+thank you very much for submitting your prescription through Chillon DrugTracker! 
 
 Below you will find possible pharmacies where you can choose from, click on the link and order your drug. 
 
@@ -86,7 +86,7 @@ Subject: Choose your pharmacy
 
 Dear {{patientName}},
 
-thank you very much for submitting your prescription through Chillon Drugtracker! 
+thank you very much for submitting your prescription through Chillon DrugTracker! 
 
 Below you will find pharmacies in your area that have {{patientDrug}} in stock: 
 
