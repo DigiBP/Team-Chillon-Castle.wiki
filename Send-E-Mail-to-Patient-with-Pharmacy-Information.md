@@ -1,4 +1,4 @@
-
+To implement this service, it was first considered to integrate automated decision making and modeling. Since  the decision "ePharmacy: yes/no" is only based on one variable and is a rather simple decision, the direct implementation with Integromat fits better. The requirement of this project to implement an automated decision making and modeling in our process was therefore rejected.
 
 ## 1. Send E-Mail to Patient with ePharmacy Information
 
