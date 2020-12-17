@@ -2,7 +2,7 @@
 
 <img width="800" alt="Send_Reminder_Patient" src="https://user-images.githubusercontent.com/67758661/101629586-e37ec580-3a21-11eb-81f0-21ee30483357.png">
 
-This service sends a reminder 3 days before the patient runs out of the drug. The timer is set directly in Camunda. To be able to test our process, we have chosen the following timer duration: ```PT1M```. The duration is a dynamic variable depending on the end date of the medication plan, which cannot be handled without a java class.  Within the E-Mail a link is sent, where the patient has to send a confirmation, if the treatment is finished or not (details see [here](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Get-Patient-Confirmation)). 
+This service sends a reminder 3 days before the patient runs out of the drug. The timer is set directly in Camunda. To be able to test our process, we have chosen the following timer duration: ```PT1M```. The duration is a dynamic variable depending on the end date of the medication plan, which cannot be handled without a java class.  Within the E-Mail a link is sent, where the patient has to confirm, whether the treatment is finished or not (details see [here](https://github.com/DigiBP/Team-Chillon-Castle/wiki/Get-Patient-Confirmation)). 
 From the [patient database,](https://docs.google.com/spreadsheets/d/1tbLYRSAfDMbr8cueQInhWVA6ISAD2c8kc9X7EonvOX8/edit?usp=sharing) we are able to get the variables needed for the E-Mail.
 
 
